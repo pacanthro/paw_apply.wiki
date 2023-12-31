@@ -1,1 +1,3 @@
-Welcome to the paw_apply wiki!
+# Welcome
+
+[Deployment Instructions](/deployment)
