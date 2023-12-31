@@ -1,3 +1,3 @@
 # Welcome
 
-[Deployment Instructions](/deployment)
+[Deployment Instructions](deployment)
